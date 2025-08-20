@@ -1,0 +1,9 @@
+{
+  "service_id": "nowhere-api",
+  "service_name": "Nowhere API",
+  "domain": "https://nowhere-api.fcc.lol",
+  "host": "localhost",
+  "port": "3112",
+  "author": "fcc",
+  "created_on": "Wed Aug 20 03:12:06 UTC 2025"
+}
